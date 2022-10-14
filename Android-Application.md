@@ -36,6 +36,10 @@ Should the polling of hardware and the sending of data be toggle-able separately
 # Dependencies, links etc
 
 * Jetpack Compose
+  * Minimum API level – At the moment its not possible/advised to use Jetpack Compose on any OS below Android 5.0 Lollipop (API 21).
+  * At the time this article was written, minimum API 21 is estimated to support 94.1% of all android devices in world.
+
+
 * Jetpack Datastore to store passwords, config etc
 * - no encryption
 * Or Jetpack Sharedpreferences:
