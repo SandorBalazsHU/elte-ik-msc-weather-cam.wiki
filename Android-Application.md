@@ -57,3 +57,9 @@ Should the polling of hardware and the sending of data be toggle-able separately
 * Settings:
 * - https://developer.android.com/jetpack/androidx/releases/preference
 
+# Architecture notes
+
+MVVM, one ViewModel per each screen
+- ViewModels return the state for their respective screens in whole, like Redux
+- callbacks will refer to ViewModel member functions that will call into the business logic/model
+
