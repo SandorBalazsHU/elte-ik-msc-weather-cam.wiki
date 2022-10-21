@@ -60,6 +60,6 @@ Should the polling of hardware and the sending of data be toggle-able separately
 # Architecture notes
 
 MVVM, one ViewModel per each screen
-- ViewModels return the state for their respective screens in whole, like Redux
+- ViewModels return the state for their respective screens
 - callbacks will refer to ViewModel member functions that will call into the business logic/model
 
