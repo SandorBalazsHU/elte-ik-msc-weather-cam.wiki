@@ -34,8 +34,8 @@ Examples:
 Endpoints usually start with the HTTP access method
 
 Endpoints:
-- under `success` - success messages
-- under `failure` - failure messages
+- under `success` - success messages by result code
+- under `failure` - failure messages by result code
 - `get-picture` - image base64 encoded as a string
 - `get-picture-decoded` - decoded jpeg image
 - `get-stations-id-api` - API key of the station
