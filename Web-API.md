@@ -36,7 +36,7 @@ Endpoints usually start with the HTTP access method
 Endpoints:
 - under `success` - success messages by result code
 - under `failure` - failure messages by result code
-- `get-picture` - image base64 encoded as a string
+- `get-picture` - image base64 encoded as a string (AFAIK this one will be in use)
 - `get-picture-decoded` - decoded jpeg image
 - `get-stations-id-api` - API key of the station
 - `get-stations-measurement-one` - one measurement
