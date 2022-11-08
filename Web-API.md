@@ -1,3 +1,6 @@
+# API Documentation
+[View in Swagger](https://editor.swagger.io/?url=https://raw.githubusercontent.com/SandorBalazsHU/elte-ik-msc-weather-cam/main/Documentation/WebApi/weather-cam-web-api.yaml)
+
 # Mock API
 
 Here is the list of available endpoints:
