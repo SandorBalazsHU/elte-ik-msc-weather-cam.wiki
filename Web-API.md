@@ -1,6 +1,9 @@
 # API Documentation
 [View in Swagger](https://editor.swagger.io/?url=https://raw.githubusercontent.com/SandorBalazsHU/elte-ik-msc-weather-cam/main/Documentation/WebApi/weather-cam-web-api.yaml)
 
+# JWT (JSON Web Token)
+The project uses the [lcobucci/jwt](https://github.com/lcobucci/jwt) library to issue and parse JWT tokens.
+
 # Mock API
 
 Here is the list of available endpoints:
