@@ -1,7 +1,5 @@
 # API Documentation
-<a href="https://editor.swagger.io/?url=https://raw.githubusercontent.com/SandorBalazsHU/elte-ik-msc-weather-cam/main/Documentation/WebApi/weather-cam-web-api.yaml" target="_blank">View in Swagger</a>
-
-[View in Swagger](https://editor.swagger.io/?url=https://raw.githubusercontent.com/SandorBalazsHU/elte-ik-msc-weather-cam/main/Documentation/WebApi/weather-cam-web-api.yaml){:target="_blank"}
+[View in Swagger](https://editor.swagger.io/?url=https://raw.githubusercontent.com/SandorBalazsHU/elte-ik-msc-weather-cam/main/Documentation/WebApi/weather-cam-web-api.yaml)
 
 # JWT (JSON Web Token)
 The project uses the [lcobucci/jwt](https://github.com/lcobucci/jwt) library to issue, parse and validate JWT tokens.
