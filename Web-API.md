@@ -1,4 +1,5 @@
 # API Documentation
+<a href="http://example.com/" target="_blank">example</a>
 [View in Swagger](https://editor.swagger.io/?url=https://raw.githubusercontent.com/SandorBalazsHU/elte-ik-msc-weather-cam/main/Documentation/WebApi/weather-cam-web-api.yaml)
 
 # JWT (JSON Web Token)
